@@ -1,0 +1,39 @@
+Jeg har valgt at skrive ansøgningen til **Microsoft** som **AI Business Solution Engineer (Power Platform)**.
+
+**Hvorfor dette valg?**
+Dette job er det absolut stærkeste match til din profil. Det kombinerer din forretningsforståelse (HA/Business Economics) med din tekniske eksekvering (Power Platform hos Siemens) og din dybere teoretiske viden om AI (NLP/LLM fra universitetet). Rollen kræver netop en profil, der kan agere "tolk" mellem kompleks teknologi og forretningsværdi – præcis der, hvor du står stærkest.
+
+Her er ansøgningen:
+
+***
+
+**Emne: AI Business Solution Engineer – Hvor forretningsværdi møder innovation i Power Platformen**
+
+Kære Hiring Manager hos Microsoft,
+
+At kunne demokratisere adgangen til AI og automatisering er, i mine øjne, en af de mest transformative bevægelser i moderne IT. Da jeg læste opslaget til stillingen som AI Business Solution Engineer, så jeg ikke bare en jobbeskrivelse, men en præcis afspejling af min passion: At bygge broen mellem komplekse tekniske muligheder og konkrete forretningsresultater ved hjælp af Microsofts økosystem.
+
+Med en baggrund, der spænder fra hands-on implementering af Power Platform-løsninger hos Siemens Energy til en dyb teoretisk forståelse for Machine Learning og NLP fra Aarhus Universitet, er jeg klar til at indtage rollen som jeres nye Trusted Advisor.
+
+**Fra manuelle processer til intelligent automatisering**
+I min tid hos Siemens Energy har jeg erfaret, at den sande værdi af "Low Code" ikke kun ligger i teknologien, men i evnen til at se processen før løsningen. Her har jeg drevet digitaliseringen af Sales Excellence-funktionen ved at konvertere tunge, manuelle Excel-processer til strømlinede flows i Power Automate og interaktive dashboards i Power BI.
+
+Jeg har ikke blot udviklet løsningerne; jeg har sikret adoptionen af dem. Det har givet mig en unik indsigt i de udfordringer, kunderne står overfor, når de skal navigere i overgangen fra legacy-systemer til en moderne cloud-baseret arkitektur. Det er denne praktiske erfaring med at skabe synlig værdi, jeg vil bringe i spil over for Microsofts kunder og partnere.
+
+**Teknisk dybde bag "Low Code" facaden**
+Mens jeg mestrer Power Platformens "drag-and-drop" univers, adskiller jeg mig ved også at forstå motoren under kølerhjelmen. Gennem min akademiske specialisering i AI og projekter som "AI Assisted Compliance" har jeg arbejdet direkte med Python, API-integrationer og LLM-rammeværk.
+
+Det betyder, at når jeg skal demonstrere Copilot Studio eller designe en arkitektur i Dataverse, så gør jeg det med en forståelse for både modellernes potentiale og deres begrænsninger. Jeg kan tale med udvikleren om API-kald og Python-scripts, men jeg kan lige så ubesværet vende mig mod ledelsen og forklare, hvordan løsningen understøtter bundlinjen.
+
+**Hvorfor mig som jeres nye kollega?**
+Som AI Business Solution Engineer kræves der mere end teknisk snilde; det kræver evnen til at lytte, forstå og inspirere. Min kombination af en HA i Erhvervsøkonomi og en teknisk overbygning gør mig i stand til hurtigt at afkode en kundes forretningsmodel og identificere, hvor Power Platformen kan løse de mest kritiske flaskehalse.
+
+Jeg søger mod Microsoft, fordi I sætter standarden for fremtidens arbejde. Jeg vil ikke bare se på fra sidelinjen – jeg vil være med til at forme, hvordan danske virksomheder udnytter potentialet i AI og Power Platformen.
+
+Jeg ser frem til muligheden for at uddybe, hvordan min profil kan bidrage til jeres team og jeres kunders succes.
+
+Med venlig hilsen,
+
+[Dit Navn]
+[Dit Telefonnummer]
+[Link til LinkedIn/Portfolio]
